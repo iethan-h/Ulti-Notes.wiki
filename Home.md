@@ -12,3 +12,4 @@ I am taking inspiration from the notebooks in another note taking application ca
 * Search feature to search for notebooks or specific words from notes
 
 # Database Schema
+![Screen Shot 2021-10-11 at 12 40 45 PM](https://user-images.githubusercontent.com/81453687/136833743-1b858acc-3cf0-4c02-9c0b-f144c371bee2.png)

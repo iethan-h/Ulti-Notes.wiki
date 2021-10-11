@@ -12,4 +12,4 @@ I am taking inspiration from the notebooks in another note taking application ca
 * Search feature to search for notebooks or specific words from notes
 
 # Database Schema
-![Database for Ulti Notes](https://dbdiagram.io/d/61632ba2940c4c4eec8df2fd)
+/Users/ethan/Pictures/Screen Shot 2021-10-11 at 12.40.45 PM.png
